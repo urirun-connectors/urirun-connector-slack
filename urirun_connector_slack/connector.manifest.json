@@ -1,0 +1,44 @@
+{
+  "id": "slack",
+  "name": "Slack Incoming Webhook",
+  "status": "stable",
+  "category": "Communication",
+  "summary": "Send contract-authorized Slack messages through slack:// URI processes.",
+  "description": "A secret-safe Incoming Webhook adapter. The webhook URL is read from SLACK_WEBHOOK_URL and never accepted in a process payload or returned by the connector.",
+  "useCases": [
+    "Operational notifications",
+    "Human escalation",
+    "Ticket and workflow status messages"
+  ],
+  "requires": [
+    "python>=3.10",
+    "SLACK_WEBHOOK_URL"
+  ],
+  "install": {
+    "mode": "pip",
+    "pipSpec": "git+https://github.com/urirun-connectors/urirun-connector-slack.git"
+  },
+  "provenance": "official",
+  "publisher": {
+    "name": "urirun-connectors",
+    "url": "https://github.com/urirun-connectors"
+  },
+  "docsUrl": "https://github.com/urirun-connectors/urirun-connector-slack",
+  "language": "python",
+  "keywords": [
+    "slack",
+    "webhook",
+    "communication",
+    "urirun"
+  ],
+  "routes": [
+    "slack://host/doctor/query/report",
+    "slack://host/message/command/send"
+  ],
+  "uriSchemes": [
+    "slack"
+  ],
+  "adapterKinds": [
+    "local-function"
+  ]
+}
