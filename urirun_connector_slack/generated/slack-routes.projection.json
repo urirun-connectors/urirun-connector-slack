@@ -1,0 +1,38 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:f5ba31789db48bef72ef5e4b613d6c0bb0a65437e9385bae38a82e7736318a04",
+      "effects": [
+        "read"
+      ],
+      "id": "slack://host/doctor/query/report",
+      "scheme": "slack",
+      "source_id": "SLACK_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_slack/connector.manifest.json",
+      "uri": "slack://host/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:f5ba31789db48bef72ef5e4b613d6c0bb0a65437e9385bae38a82e7736318a04",
+      "effects": [
+        "write"
+      ],
+      "id": "slack://host/message/command/send",
+      "scheme": "slack",
+      "source_id": "SLACK_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_slack/connector.manifest.json",
+      "uri": "slack://host/message/command/send"
+    }
+  ],
+  "entry_count": 2,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SLACK_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_slack/connector.registry.policy",
+  "spec_sha256": "sha256:bd047fe16b3234af7cbb09c4e4fe2fb7c5a88a4d2eec2182bfd3b35dd97c0945",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

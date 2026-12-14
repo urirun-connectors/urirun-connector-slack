@@ -1,0 +1,4 @@
+# wellmanifest.registry/toon@1 projection=SLACK_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[2]{id,uri,source_kind,effects}:
+  slack://host/doctor/query/report,slack://host/doctor/query/report,connector,read
+  slack://host/message/command/send,slack://host/message/command/send,connector,write
