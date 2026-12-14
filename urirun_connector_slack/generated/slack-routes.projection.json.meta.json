@@ -1,0 +1,23 @@
+{
+  "artifactSha256": "sha256:c348174b5c9beca46b53f6497ce636356c8ba26735a0e70b7efb6b87c0be72e6",
+  "entryCount": 2,
+  "extraArtifacts": [
+    {
+      "artifactSha256": "sha256:4112ac8ce2539907498ec6a56ba9aa2e4bba4fb92aa31ff30f878db107bddebe",
+      "format": "toon@1",
+      "path": "urirun_connector_slack/generated/slack-routes.toon"
+    }
+  ],
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "SLACK_ROUTES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:2f518ceca4f8cb05b128fd951fc1f0a22428acf778147c549143fbbcbeed001d",
+  "source": "urirun_connector_slack/connector.registry.policy",
+  "specSha256": "sha256:bd047fe16b3234af7cbb09c4e4fe2fb7c5a88a4d2eec2182bfd3b35dd97c0945",
+  "target": "urirun_connector_slack/generated/slack-routes.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "wellmanifest.registry/connectors/v1"
+}
